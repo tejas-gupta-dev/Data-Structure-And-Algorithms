@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/1020-number-of-enclaves) |
 | [1386-cinema-seat-allocation](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/1386-cinema-seat-allocation) |
+| [1929-concatenation-of-array](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/1929-concatenation-of-array) |
 | [2029-stone-game-ix](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/2029-stone-game-ix) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -165,4 +166,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/0020-valid-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
