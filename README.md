@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/0040-combination-sum-ii) |
 | [0130-surrounded-regions](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/0130-surrounded-regions) |
 | [0220-contains-duplicate-iii](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/0220-contains-duplicate-iii) |
+| [0485-max-consecutive-ones](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/0485-max-consecutive-ones) |
 | [0523-continuous-subarray-sum](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/0704-binary-search) |
