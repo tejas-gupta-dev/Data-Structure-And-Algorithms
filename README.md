@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/1929-concatenation-of-array) |
 | [2029-stone-game-ix](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/2029-stone-game-ix) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/2097-valid-arrangement-of-pairs) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/0130-surrounded-regions) |
 | [0785-is-graph-bipartite](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/1020-number-of-enclaves) |
+| [2097-valid-arrangement-of-pairs](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/2097-valid-arrangement-of-pairs) |
 ## Union-Find
 |  |
 | ------- |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/0785-is-graph-bipartite) |
+| [2097-valid-arrangement-of-pairs](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/2097-valid-arrangement-of-pairs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -172,4 +175,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/1929-concatenation-of-array) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
