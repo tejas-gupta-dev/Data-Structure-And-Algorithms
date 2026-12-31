@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/0785-is-graph-bipartite) |
+| [1791-find-center-of-star-graph](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/2097-valid-arrangement-of-pairs) |
 ## Dynamic Programming
 |  |
