@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/0704-binary-search) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Breadth-First Search
@@ -188,4 +189,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/2097-valid-arrangement-of-pairs) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/tejas-gupta-dev/Data-Structure-And-Algorithms/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
